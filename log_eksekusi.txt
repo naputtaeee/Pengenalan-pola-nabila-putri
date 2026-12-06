@@ -1,0 +1,60 @@
+========================================================================================
+  SISTEM GENERATOR BUKTI PERHITUNGAN MANUAL KLASIFIKASI KNN (k = 5, VERSI UAS)
+  Mata Kuliah : Pengenalan Pola (Pattern Recognition)
+  Dataset     : dataset_fitur_hsv_glcm.xlsx (158 sampel citra)
+========================================================================================
+[INFO] Membaca dataset: dataset_fitur_hsv_glcm.xlsx (Ukuran: 158 baris x 14 kolom)
+[SUKSES] Menyimpan dataset terbagi ke: dataset_split_train_test.xlsx
+        -> Data Latih: 126 sampel (79.7%)
+        -> Data Uji  : 32 sampel (20.3%)
+
+[CEK SAMPEL CITRA] IMG_5981.jpg -> Di Data Latih: True | Di Data Uji: False
+  -> Citra IMG_5981.jpg masuk ke Data Latih (baris 1 Data Latih).
+  -> Simulasi interaktif sheet KNN_Satu_Sampel secara default menggunakan data uji pertama: IMG_6245.jpg.
+
+[TUNING] Menjalankan validasi silang 5-fold (k = 1 s.d. 15) pada 126 data latih...
+  k =  1 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k =  2 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k =  3 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k =  4 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k =  5 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k =  6 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k =  7 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k =  8 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k =  9 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k = 10 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k = 11 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k = 12 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k = 13 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k = 14 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+  k = 15 | Folds: [1.0, 1.0, 1.0, 1.0, 1.0] | Rata-rata: 1.0000 | Std: 0.0000
+
+[HASIL TUNING] K_FINAL Ditetapkan: k = 5
+               Rata-rata Akurasi CV: 100.00%
+               Standar Deviasi (N) : 0.0000
+               Alasan: Semua k=1..15 seri di akurasi CV 100%, dipilih k=5 karena ganjil, lebih tahan noise, dan sesuai kode utama main.py.
+[SUKSES] Menyimpan hasil lengkap scikit-learn ke: hasil_sklearn.xlsx
+[SUKSES] Menyimpan grafik Tuning k ke: tuning_k.png
+[SUKSES] Menyimpan grafik Confusion Matrix ke: confusion_matrix.png
+[SUKSES] Menyimpan grafik Metrik Evaluasi ke: metrik_per_kelas.png
+
+[WORKBOOK] Membangun workbook perhitungan manual: Perhitungan_Manual_Lengkap_UTS_UAS.xlsx (k = 5)...
+[GABUNG UTS+UAS] 5 sheet dari Perhitungan_Manual_1_Data_Citra.xlsx berhasil digabung ke Perhitungan_Manual_Lengkap_UTS_UAS.xlsx.
+[SUKSES] Seluruh 17 sheet berhasil dibangun dan disimpan ke: Perhitungan_Manual_Lengkap_UTS_UAS.xlsx
+
+[VERIFIKASI] Membuka workbook melalui Microsoft Excel COM Engine...
+  [Excel COM] STATUS_ERROR_COUNT: 0
+  [Excel COM] HASIL_VERIFIKASI_RUMUS: SEMUA_RUMUS_VALID_TANPA_ERROR
+  [Excel COM] AKURASI_MANUAL_EXCEL: 1
+  [Excel COM] AKURASI_SKLEARN: 1
+  [Excel COM] SELISIH_AKURASI: 0
+  [Excel COM] SPESIFISITAS_MACRO_MANUAL: 1
+  [Excel COM] SPESIFISITAS_MACRO_SKLEARN: 1
+  [Excel COM] TOTAL_GRAFIK_NATIVE_EXCEL: 8
+
+[VERIFIKASI SUKSES] Tidak ditemukan error formula (#NAME?, #REF!, #DIV/0!, #VALUE!) di seluruh sheet!
+[SUKSES] Dokumen README.md berhasil dibuat.
+
+========================================================================================
+  SELURUH PROSES EKSEKUSI, GENERASI EXCEL, DAN VERIFIKASI BERHASIL 100%!
+========================================================================================
